@@ -13,7 +13,8 @@
 
 A compact, low-cost **stationary desk robot** built on a **Raspberry Pi 3 Model B+**. Speech goes in through a USB mic, the **Perplexity API** handles the reasoning, and answers come out of a speaker. It also has a Pi camera for basic visual awareness.
 
-> Project at VIT-AP University, under the guidance of **Prof. Balusa Bhanu Chander**
+> 🛠️ Designed and built by **Prathik N** · B.Tech ECE, VIT-AP University
+> Under the guidance of **Prof. Balusa Bhanu Chander**
 
 | Final prototype | Component locations |
 |:---:|:---:|
@@ -137,6 +138,14 @@ Python · SpeechRecognition · pyttsx3 · Perplexity API · picamera2 / picamera
 1. D. Allwin Sanjay, "Simple implementation of AI functionalities such as classification, regression, and recognition on low-cost robotics platforms," IJSET, Vol. 12, Issue 2, 2024.
 2. A. B. Rashid, "AI revolutionizing industries worldwide: A comprehensive review," ScienceDirect, 2024.
 3. L. Takahashi, "Democratizing automation and the evolution towards true AI-driven robotics," PMC, 2025.
+
+## 👨‍💻 Creator
+
+**Prathik N**, B.Tech Electronics & Communication Engineering, VIT-AP University
+
+Creator of this robot: from the idea and hardware build to the software that ties speech, AI and vision together.
+
+[![GitHub](https://img.shields.io/badge/GitHub-prathiknaveen-181717?style=flat-square&logo=github)](https://github.com/prathiknaveen)
 
 ## License
 
