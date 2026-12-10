@@ -1,0 +1,6 @@
+SpeechRecognition
+pyaudio
+pyttsx3
+requests
+RPi.GPIO
+# picamera2 is preinstalled on Raspberry Pi OS Bookworm
