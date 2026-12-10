@@ -31,7 +31,6 @@ A compact, low-cost **stationary desk robot** built on a **Raspberry Pi 3 Model 
 - [Project structure](#project-structure)
 - [Tech stack](#tech-stack)
 - [Future scope](#future-scope)
-- [Team](#team)
 
 ## What it does
 
@@ -132,17 +131,6 @@ Python · SpeechRecognition · pyttsx3 · Perplexity API · picamera2 / picamera
 - Gesture and motion tracking
 - Support for more languages
 - Wheels or actuators to turn it into a semi-autonomous mobile robot
-
-## Team
-
-- **Prathik Naveen** ([@prathiknaveen](https://github.com/prathiknaveen))
-- Natalia Rakesh
-- Niranjan S
-- Arwin K Reji
-- Abin Ciby Thomas
-- Dan Nainu John
-
-Guide: **Prof. Balusa Bhanu Chander**, VIT-AP University
 
 ## References
 
