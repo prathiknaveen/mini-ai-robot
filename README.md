@@ -13,7 +13,7 @@
 
 A compact, low-cost **stationary desk robot** built on a **Raspberry Pi 3 Model B+**. Speech goes in through a USB mic, the **Perplexity API** handles the reasoning, and answers come out of a speaker. It also has a Pi camera for basic visual awareness.
 
-> 🛠️ Designed and built by **Prathik N** · B.Tech ECE, VIT-AP University
+> 🛠️ Designed and built by **Prathik N** · B.Tech ECE, VIT-AP University<br>
 > Under the guidance of **Prof. Balusa Bhanu Chander**
 
 | Final prototype | Component locations |
